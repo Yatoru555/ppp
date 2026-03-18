@@ -1,0 +1,90 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: url('images/51ED5247-628F-4D4F-92B9-6814AAECA442.jpg') no-repeat center center fixed;
+    background-size: cover; /* картинка растягивается на весь экран */
+}
+
+
+.Mcbooks-Shop {
+    width: 250px;
+    height: 20px;
+    border: none;
+    background: none;
+    font-size: 29px;
+    color: white;
+
+    position: absolute;
+    top: 170px;
+    left: 620px;
+
+}
+
+
+.logforfree {
+    width: 300px;
+    height: 60px;
+    background: flex;
+    background-color: rgb(10, 226, 255);
+    border-radius: 30px;
+    border-color: rgb(10, 226, 255);
+    font-size: 17px;
+    color: black;
+    cursor: pointer;
+
+    position: absolute;
+    top: 330px;
+    left: 560px;
+
+}
+
+.loggoogle {
+    width: 300px;
+    height: 60px;
+    background: flex;
+    background-color: rgb(242, 255, 0);
+    border-radius: 30px;
+    border-color: rgb(221, 255, 0);
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+
+    position: absolute;
+    top: 400px;
+    left: 560px;
+}
+
+.logfacebook {
+    width: 300px;
+    height: 60px;
+    background: flex;
+    background-color: rgb(0, 255, 13);
+    border-radius: 30px;
+    border-color: rgb(26, 255, 0);
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+
+    position: absolute;
+    top: 470px;
+    left: 560px;
+}
+
+.logguest {
+    width: 130px;
+    height: 40px;
+    background: flex;
+    background-color: gray;
+    border-radius: 70px;
+    border-color: gray;
+    font-size: 14px;
+    color: rgb(244, 244, 244);
+    cursor: pointer;
+
+    position: absolute;
+    top: 540px;
+    left: 640px;
+}
